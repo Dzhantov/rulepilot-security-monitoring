@@ -234,3 +234,12 @@ and closed without escalation.
 
 All actions were performed within an authorized,
 controlled laboratory environment.
+
+## 14. Investigation Evidence
+
+### Evidence 01 - Threat Hunting Overview
+
+Overview of collected security findings in Wazuh
+during the last 30 days.
+
+![Threat Hunting Overview](../evidence/lab-001/01-threat-hunting-overview.png)
