@@ -102,7 +102,7 @@ classification, limitations, and recommendations.
 
 | ID | Investigation | Status |
 |---|---|---|
-| LAB-001 | Privileged Command Execution | Completed |
+| LAB-001 |  [Privileged Command Execution](investigations/LAB-001-privileged-command-execution.md) | Completed |
 | LAB-002 | Authentication Monitoring and Brute Force | In progress |
 | LAB-003 | File Integrity Monitoring | Planned |
 | LAB-004 | Windows Account Monitoring | Planned |
