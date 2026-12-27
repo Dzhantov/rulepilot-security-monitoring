@@ -105,26 +105,39 @@ No actual credential values are included in this report.
 
 ## 6. Investigation Timeline
 
-The following timeline uses timestamps displayed
-in the Wazuh Dashboard.
+The following timeline compares the original event
+timestamps (event.start) with the finding timestamps
+(@timestamp) displayed in the Wazuh Dashboard.
 
-| Time | Event |
-|---|---|
-| 15:39:39 | Successful SSH authentication |
-| 15:39:59 | Privileged command execution |
+All timestamps are displayed in local time (UTC+2).
 
-Approximately 20 seconds elapsed between the two
-observed findings.
+| Event Time (event.start) | Finding Timestamp (@timestamp) | Event |
+|---|---|---|
+| 15:35:22 | 15:35:24 | Local privileged command execution (tty1) |
+| 15:39:35 | 15:39:39 | Successful SSH authentication |
+| 15:39:48 | 15:39:59 | Remote privileged command execution (pts/0) |
+
+Approximately 13 seconds elapsed between successful
+SSH authentication and the subsequent privileged
+command execution.
+
+The corresponding findings were recorded approximately
+20 seconds apart according to their @timestamp values.
+
+This difference highlights the importance of
+distinguishing original event timestamps from
+finding timestamps during security investigations.
 
 ```mermaid
 flowchart TD
-    A["Successful SSH Authentication"]
-    B["Source: 192.168.56.1"]
-    C["20 seconds later"]
-    D["Sudo Command Execution"]
-    E["Target user: root"]
-    F["Alert Triage"]
-    G["Benign True Positive"]
+    A["15:35:22 - Local Sudo Execution"]
+    B["15:39:35 - Successful SSH Authentication"]
+    C["Source IP: 192.168.56.1"]
+    D["13 seconds later"]
+    E["15:39:48 - Remote Sudo Execution"]
+    F["Effective user: root"]
+    G["Alert Triage"]
+    H["Benign True Positive"]
 
     A --> B
     B --> C
@@ -132,6 +145,7 @@ flowchart TD
     D --> E
     E --> F
     F --> G
+    G --> H
 ```
 
 ## 7. Investigation Analysis
