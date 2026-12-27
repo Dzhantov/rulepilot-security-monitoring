@@ -243,3 +243,41 @@ Overview of collected security findings in Wazuh
 during the last 30 days.
 
 ![Threat Hunting Overview](../evidence/lab-001/01-threat-hunting-overview.png)
+
+### Evidence 02 - Local Privileged Command Execution
+
+The system-auth integration recorded a privileged
+command executed by wazuh-user with root privileges
+through the local Linux terminal (tty1).
+
+- Event time: 15:35:22
+- Process ID: 11510
+- Effective user: root
+
+![Local Sudo Execution](../evidence/lab-001/02-local-sudo-execution.png)
+
+### Evidence 03 - Successful SSH Authentication
+
+Successful SSH authentication originating from
+the known Windows host within the private
+virtual network.
+
+- Event time: 15:39:35
+- Source IP: 192.168.56.1
+- Source port: 59192
+- Authentication result: Success
+
+![Successful SSH Authentication](../evidence/lab-001/03-successful-ssh-authentication.png)
+
+### Evidence 04 - Remote Privileged Command Execution
+
+Privileged command execution through the remote
+terminal (pts/0), observed 13 seconds after
+successful SSH authentication.
+
+- Event time: 15:39:48
+- Process ID: 12803
+- Initiating user: wazuh-user
+- Effective user: root
+
+![Remote Sudo Execution](../evidence/lab-001/04-remote-sudo-execution.png)
