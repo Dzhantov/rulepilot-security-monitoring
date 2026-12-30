@@ -145,7 +145,11 @@ classification, limitations, and recommendations.
 - [x] Establish SSH connectivity
 - [x] Access Wazuh Dashboard
 - [x] Investigate privileged command execution
-- [ ] Complete authentication investigation
+- [x] Complete authentication investigation
+- [x] Investigate SIEM log ingestion failure
+- [x] Restore Wazuh Engine functionality
+- [ ] Complete end-to-end recovery validation
+- [ ] Document SIEM troubleshooting investigation
 - [ ] Configure trusted Dashboard TLS certificate
 - [ ] Deploy Windows Wazuh Agent
 
