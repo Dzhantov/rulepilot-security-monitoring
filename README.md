@@ -103,7 +103,7 @@ classification, limitations, and recommendations.
 | ID | Investigation | Status |
 |---|---|---|
 | LAB-001 |  [Privileged Command Execution](investigations/LAB-001-privileged-command-execution.md) | Completed |
-| LAB-002 | Authentication Monitoring and Brute Force | In progress |
+| LAB-002 | [SSH Authentication Failure Investigation](investigations/LAB-002-ssh-authentication-investigation.md) | Completed |
 | LAB-003 | File Integrity Monitoring | Planned |
 | LAB-004 | Windows Account Monitoring | Planned |
 | LAB-005 | Vulnerability Detection | Planned |
