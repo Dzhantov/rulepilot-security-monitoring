@@ -119,13 +119,21 @@ classification, limitations, and recommendations.
 - Linux fundamentals
 - Network troubleshooting
 - Authentication log analysis
+- SSH authentication investigation
 - Privileged command investigation
 - Alert triage and classification
+- False positive and benign true positive assessment
 - Event correlation
 - Timeline reconstruction
 - Log normalization
+- Multi-source log analysis (system-auth and auditd)
 - MITRE ATT&CK interpretation
 - Security investigation documentation
+- SIEM log ingestion troubleshooting
+- Linux process and service diagnostics
+- Root cause analysis
+- API health checks
+- Service recovery and validation
 
 ## Project Roadmap
 
