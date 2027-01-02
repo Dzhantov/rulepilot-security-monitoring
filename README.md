@@ -100,6 +100,15 @@ Each investigation documents the observed activity,
 collected evidence, investigation methodology,
 classification, limitations, and recommendations.
 
+### Production Security Investigations
+
+Investigations of real security-related events observed
+in the production environment of RulePilot.app.
+
+| ID | Investigation | Classification | Severity | Status |
+|---|---|---|---|---|
+| CASE-001 | [Production Bot Investigation](investigations/CASE-001-production-bot-investigation.md) | Benign Activity | Low | Completed |
+
 | ID | Investigation | Status |
 |---|---|---|
 | LAB-001 |  [Privileged Command Execution](investigations/LAB-001-privileged-command-execution.md) | Completed |
@@ -134,6 +143,15 @@ classification, limitations, and recommendations.
 - Root cause analysis
 - API health checks
 - Service recovery and validation
+- Production web traffic monitoring
+- Web Application Firewall (WAF) analysis
+- IP address and ASN investigation
+- Forward-Confirmed Reverse DNS (FCrDNS)
+- TLS fingerprint analysis (JA4)
+- OSINT and Threat Intelligence
+- VirusTotal and AbuseIPDB analysis
+- Bot identification and attribution
+- Security risk assessment
 
 ## Project Roadmap
 
